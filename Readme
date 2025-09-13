@@ -1,0 +1,17 @@
+ANALISIS DE COSTO COMPUTACIONAL Y RECURSIVIDAD OPERATIVA
+
+1) En el inicio del conteo de la tupla con el bucle se inician los numeros de 5 en 5
+en un rango de 6 numeros en aumento se puede evidenciar que se ocupa mas espacio en la suma 
+de cantidad y se aumenta el tiempo de labor del proceso.
+
+2) En el rango recorrido de par en par reduce el pico de elevacion pero el tiempo se aumenta
+notoriamente.
+
+3) Entre mas corta es la distacia de recorrido entre los datos de la tupla,
+el pico de alamcenamiento es menor.
+
+4) Entre mas larga sea la lista por recorrer entonces sera mucho mas lenta la respuesta 
+por recorridos mas largos.
+
+5) En el grafico de logaritmo se evidencia que tienden a elevarse sus puntos con cierta 
+inestabilidad en el comportameinto. 

@@ -1,0 +1,23 @@
+
+ESTRUCTURA DE DATOS 
+
+1) Credenciales de Windows.
+    - Eliminar los usuarios de Git Hub
+
+2) Abrir la carpeta de trabajo.
+    -   Donde se esta desarrollando el trabajo actualmente.
+    Postdata: Si coloco mal el nombre no me califican.
+
+3) Quitar la cuenta del otro usuario donde sale el muñequito.
+
+4) Abrir la terminal y correr los siguientes dos comandos:
+    git config --global user.name "CarlosGomezB"
+    git config --global user.email "carlosandres.gomezbalanta1524@gmail.com
+
+5) Luego ir a source control y publish to Git Hub
+
+6) Iniciar sección de Git Hub por web
+
+7) Luego enviar nuevamente a vsc en el cual daremos la opción de "Publish to Git Hub public repository"
+
+8) TENEER EN CUENTA: Subir siempre los cambios que acabo de ejecutar en la ultima versión estable.
